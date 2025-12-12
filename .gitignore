@@ -1,0 +1,18 @@
+# Data
+data/
+datasets/
+*.zip
+*.csv
+
+# Model Checkpoints (용량 문제로 제외, 필요시 구글 드라이브 링크 공유 추천)
+*.pth
+*.pt
+output/
+
+# Python & Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.env
+venv/
