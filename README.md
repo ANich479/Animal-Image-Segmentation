@@ -10,9 +10,10 @@
 * **Final Score**: **mIoU 0.83015** (Private Leaderboard Best Score)
 * **Model**: SegFormer-B3 based Ensemble
 
+대회 링크: https://dacon.io/competitions/official/236636/overview/description
+
 ---
 
-대회 링크: https://dacon.io/competitions/official/236636/overview/description
 
 ## 🛠 Approach & Method
 
